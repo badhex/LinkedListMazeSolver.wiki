@@ -41,3 +41,7 @@ Example:
 maze_solver = BFSMazeSolver(maze, start, end)
 shortest_path = maze_solver.solve()
 print(shortest_path)
+maze_solver.start = "new room ID"
+maze_solver.end = "new room ID"
+another_shortest_path = maze_solver.solve()
+print(another_shortest_path)
